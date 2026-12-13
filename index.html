@@ -173,7 +173,7 @@ body { background:#05080f; color:#dce6f5; font-family:'Georgia',serif; overflow:
 <div id="sidebar-overlay"></div>
 <div id="header">
   <h1>STYLIANOS SYROPOULOS</h1>
-  <p>RESEARCH UNIVERSE &mdash; 100 PUBLICATIONS</p>
+  <p>RESEARCH UNIVERSE &mdash; 108 PUBLICATIONS</p>
 </div>
 <div id="sidebar"><h3>Themes</h3></div>
 <svg id="main-svg"></svg>
@@ -248,7 +248,10 @@ const BRIDGES = {
   78:{ secondary:'altruism',   note:'Collective climate action as large-scale cooperation' },
   93:{ secondary:'climate',    note:'Ecological humility meets planetary geoengineering' },
   96:{ secondary:'altruism',   note:'Intergenerational concern steers high-impact careers' },
-  98:{ secondary:'altruism',   note:'Present-day poverty shapes concern for the future' },
+  97:{ secondary:'altruism',   note:'Present-day poverty shapes concern for the future' },
+  104:{ secondary:'altruism',  note:'Intergenerational concern makes work feel meaningful' },
+  105:{ secondary:'peace',     note:'Political distrust shapes pandemic safety behavior' },
+  108:{ secondary:'morality',  note:'How people morally judge helping distant future people' },
 };
 
 // ── CITATION COUNTS (from Google Scholar) ─────────────────────────────────
@@ -267,7 +270,7 @@ const CITES = {
 // ── LAST-AUTHOR PAPERS (Syropoulos is senior/last author) ─────────────────
 const LAST_PAPERS = new Set([
   31,48,49,50,51,52,53,57,60,63,65,67,68,70,72,76,79,82,87,90,
-  91,93,96,97,99,100,
+  91,93,96,98,99,101,103,104,107,
 ]);
 
 // ── MENTEE PAPERS (contain † grad, †† undergrad, or ‡ postdoc mentee) ──────
@@ -300,8 +303,13 @@ const MENTEE_PAPERS = new Set([
   91,  // ‡ Law (postdoc)
   92,  // ‡ Law (postdoc)
   96,  // ‡ Law (postdoc), †† Antoniadis (undergrad)
-  97,  // †† Wang (undergrad), ‡ Law (postdoc)
-  98,  // ‡ Law (postdoc), † Capozzoli (grad)
+  97,  // ‡ Law (postdoc), † Capozzoli (grad)
+  101, // ‡ Law (postdoc)
+  103, // †† Wang (undergrad), ‡ Law (postdoc)
+  104, // ‡ Law (postdoc), †† Wang (undergrad)
+  105, // ‡ Law (postdoc)
+  107, // ‡ Law (postdoc), † Capozzoli (grad)
+  108, // ‡ Law (postdoc)
 ]);
 
 // ── CO-AUTHOR DATA (all named collaborators per paper, excl. Syropoulos) ───
@@ -402,10 +410,18 @@ const COAUTHORS = {
   94: ['Garau','Lo Destro','Rullo','Prati','Visintin'],
   95: ['Tiwathia','Watamanuk','Dodson','Law','Thulin'],
   96: ['Law','Antoniadis','Rogers','Young','Goya-Tocchetto','Amormino'],
-  97: ['Wang','Law','Young'],
-  98: ['Law','Signorini','Capozzoli','Young',"O'Connor"],
-  99: ['Loustau','Mah','Park','Dixon-Gordon','Markowitz','Nteta','Reid','Ginn','Suh','Lickel','Young'],
-  100:['Loustau','Young','Wylie'],
+  97: ['Law','Signorini','Capozzoli','Young',"O'Connor"],
+  98: ['Loustau','Mah','Park','Dixon-Gordon','Markowitz','Nteta','Reid','Ginn','Suh','Lickel','Young'],
+  99: ['Loustau','Young','Wylie'],
+  100:['Ward','Grapsas'],
+  101:['Law','Young'],
+  102:['Holzknecht','Schwaiger','Blanco','Huber','Kirchler'],
+  103:['Wang','Law','Young'],
+  104:['Law','Wang','Rogers','Young','Goya-Tocchetto','Amormino'],
+  105:['McLamore','Law','Leidner','van Bezouw','Paladino','Rovenpor','Baumert','Bilewicz','Bilgen','Chatard','Chekroun','Chinchilla','Choi','Euh','Gomez','Kardos','Khoo','Li','Legal','Loughnan','Mari','Tan-Mansukhani','Muldoon','Noor','Petrovic','Selvanathan','Ulug','Wohl','Yeung','Young','Zein'],
+  106:['Reinson','Post','Mazar','Reeck','Saulitis','Shah','Uusberg'],
+  107:['Law','Capozzoli','Young'],
+  108:['Law','Young',"O'Connor"],
 };
 
 // ── JOURNAL FULL NAMES ─────────────────────────────────────────────────────
@@ -457,6 +473,9 @@ const JOURNAL_NAMES = {
   'CJP':         'Canadian Journal of Philosophy',
   'Clim Change': 'Climatic Change',
   'Self Id':     'Self and Identity',
+  'Nat Comms':   'Nature Communications',
+  'J Bus Psych': 'Journal of Business and Psychology',
+  'J Soc Psych': 'The Journal of Social Psychology',
 };
 
 // ── INSTITUTIONS ───────────────────────────────────────────────────────────
@@ -476,7 +495,11 @@ function getAffil(year) {
 
 // ── PAPERS ─────────────────────────────────────────────────────────────────
 const PAPERS = [
-  {n:98,first:'Law',      year:2026,abbr:'PSPB',        theme:'future',    title:'Why Global Poverty in the Present Matters for Intergenerational Concern and the Future of Humanity',doi:'https://osf.io/preprints/psyarxiv/2a5qn_v2'},
+  {n:108,first:'Law',year:2026,abbr:'BJSP',theme:'future',title:'What We Owe the Present: The Perceived Morality of Longtermism and Helping Distant Future People',doi:'https://osf.io/preprints/psyarxiv/s5jkc'},
+  {n:107,first:'Law',year:2026,abbr:'J Soc Psych',theme:'future',title:'Toward a psychology of intergenerational futures thinking: Longitudinal evidence linking intergenerational dispositions to collective action for future humanity',doi:'https://osf.io/ycwg2_v1'},
+  {n:104,first:'Law',year:2026,abbr:'J Bus Psych',theme:'future',title:'Impartial Intergenerational Beneficence as a Source of Work Meaningfulness',doi:''},
+  {n:101,first:'Law',year:2026,abbr:'Futures',theme:'future',title:'Who cares about the future? A large-scale investigation into the sociodemographic predictors of self- and other-oriented future concern',doi:'https://doi.org/10.1016/j.futures.2026.103975'},
+  {n:97,first:'Law',year:2026,abbr:'PSPB',theme:'future',title:'Why poverty in the present matters for intergenerational concern and the future of humanity',doi:'https://doi.org/10.1177/01461672261469612'},
   {n:96,first:'Law',      year:2026,abbr:'JCASP',       theme:'future',    title:'Impartial Intergenerational Beneficence Predicts Interest in High-Impact, Long-Term Oriented Careers',doi:'https://doi.org/10.1002/casp.70310'},
   {n:90,first:'Capozzoli',year:2026,abbr:'GPIR',        theme:'future',    title:'Future Generations Hold the Lowest Moral Standing, Even Below Present-Day Marginalized Human and Non-Human Outgroups',doi:'https://doi.org/10.1177/13684302261426259'},
   {n:87,first:'Law',      year:2026,abbr:'Futures',     theme:'future',    title:'Americans Underestimate Their Concern for Future Generations',doi:'https://doi.org/10.1016/j.futures.2026.103819'},
@@ -499,6 +522,8 @@ const PAPERS = [
   {n:30,first:'Syropoulos',year:2023,abbr:'Nat Rev Psy',theme:'future',    title:'Improving the lives of future people',doi:'https://doi.org/10.1038/s44159-023-00249-x'},
   {n:22,first:'Syropoulos',year:2023,abbr:'JEP',        theme:'future',    title:'Our responsibility to future generations: The case for intergenerational approaches',doi:'https://doi.org/10.1016/j.jenvp.2023.102006'},
 
+  {n:102,first:'Holzknecht',year:2026,abbr:'Nat HB',theme:'climate',title:'Fifty-five crowdsourced designs assessing carbon pricing support in the USA',doi:'https://doi.org/10.1038/s41562-026-02629-8'},
+  {n:100,first:'Ward',year:2026,abbr:'JEP',theme:'climate',title:'Re-examining the prevalence of Self-focused Value Profiles and Their Relation to Climate Change Outcomes in the European Social Survey',doi:'https://doi.org/10.1016/j.jenvp.2026.103245'},
   {n:95,first:'Tiwathia', year:2026,abbr:'Clim Change', theme:'climate',   title:'Majority of Americans Support Climate-Friendly Content in Entertainment',doi:'https://doi.org/10.1007/s10584-026-04258-6'},
   {n:86,first:'Janssen',  year:2026,abbr:'Space Policy',theme:'climate',   title:'Examining the meaning of sustainability on the Moon',doi:'https://doi.org/10.1016/j.spacepol.2026.101761'},
   {n:78,first:'Goldwert', year:2026,abbr:'PNAS Nexus',  theme:'climate',   title:'A Megastudy of Behavioral Interventions to Catalyze Collective Climate Action',doi:'https://doi.org/10.1093/pnasnexus/pgaf400'},
@@ -534,7 +559,7 @@ const PAPERS = [
   {n:3, first:'Syropoulos',year:2021,abbr:'JEP',        theme:'altruism',  title:'The role of gratitude in motivating intergenerational environmental stewardship',doi:'https://doi.org/10.1016/j.jenvp.2020.101517'},
   {n:7, first:'Syropoulos',year:2021,abbr:'PID',        theme:'altruism',  title:'A grateful eye towards the future? Gratitude relates to consideration of future consequences',doi:'https://doi.org/10.1016/j.paid.2021.110911'},
 
-  {n:97,first:'Wang',     year:2026,abbr:'Soc Cog',     theme:'morality',  title:'Investigating Relationships Between Moral Foundations and Support for Revenge',doi:'https://osf.io/preprints/psyarxiv/zkc65_v1'},
+  {n:103,first:'Wang',     year:2026,abbr:'Soc Cog',     theme:'morality',  title:'Investigating Relationships Between Moral Foundations and Support for Revenge',doi:'https://osf.io/preprints/psyarxiv/zkc65_v1'},
   {n:93,first:'DesRoches',year:2026,abbr:'CJP',         theme:'morality',  title:'Ecological Humility and Geoengineering the Earth',doi:'https://doi.org/10.1017/can.2026.10076'},
   {n:91,first:'Law',      year:2026,abbr:'Pol Psych',   theme:'morality',  title:'Dispelling the Myth of Moral Inversion: Liberal Universalism Coexists with Close-Other Concern',doi:'https://doi.org/10.1111/pops.70158'},
   {n:89,first:'Lifshin',  year:2026,abbr:'GPIR',        theme:'morality',  title:'Am Not an Animal – I am an American: Disassociation from animals and cultural worldview defense',doi:'https://doi.org/10.1177/1368430226142593'},
@@ -546,7 +571,8 @@ const PAPERS = [
   {n:12,first:'Ge',       year:2022,abbr:'CCR',          theme:'morality',  title:'Constructivist Self-Construal: A Cross-Cultural Comparison',doi:'https://doi.org/10.1177/10693971211055276'},
   {n:1, first:'Piazza',   year:2019,abbr:'SPPS',         theme:'morality',  title:'Which appraisals are foundational to moral judgment? Harm, injustice, and beyond',doi:'https://doi.org/10.1177/1948550618801326'},
 
-  {n:100,first:'Loustau', year:2026,abbr:'Pol Psych',   theme:'intergroup',title:'Partisans Underestimate and are Influenced by In-and-Out-Party Dynamic Norms',doi:''},
+  {n:105,first:'McLamore',year:2026,abbr:'GPIR',theme:'intergroup',title:'Distrustful Complacency and Compliance with Coronavirus Prevention Measures in the United States and Across the World',doi:'https://osf.io/preprints/psyarxiv/d3jtn_v1'},
+  {n:99,first:'Loustau',year:2026,abbr:'Pol Psych',theme:'intergroup',title:'Partisans Underestimate and are Influenced by In-and-Out-Party Dynamic Norms',doi:'https://doi.org/10.1111/pops.70194'},
   {n:94,first:'Garau',    year:2026,abbr:'JCASP',       theme:'intergroup',title:'Cultural Humility Mitigates the Negative Effect of Collective Narcissism on Support for Multiculturalism',doi:'https://doi.org/10.1002/casp.70304'},
   {n:92,first:'Wu',       year:2026,abbr:'GPIR',        theme:'intergroup',title:'Shifting Demographics, Shifting Perceptions: How Race and Politics Shape Reactions to the Majority-Minority Future',doi:'https://doi.org/10.1177/13684302261454594'},
   {n:85,first:'Syropoulos',year:2026,abbr:'GPIR',       theme:'intergroup',title:'Presidential Candidate Endorsements by Scientific Journals Decrease Trust in Science',doi:'https://doi.org/10.1177/13684302261425955'},
@@ -572,7 +598,8 @@ const PAPERS = [
   {n:8, first:'Syropoulos',year:2021,abbr:'Pol Psych',  theme:'peace',     title:'Positive and negative peace as predictors of effective governmental responses to COVID-19',doi:'https://doi.org/10.1111/pops.12773'},
   {n:4, first:'Syropoulos',year:2021,abbr:'P&C',        theme:'peace',     title:'Deadly but protective: Americans\' unique perception of weapons',doi:'https://doi.org/10.1037/pac0000507'},
   {n:2, first:'Syropoulos',year:2020,abbr:'P&C',        theme:'peace',     title:'Personal safety and positive life outcomes: Cross-national evidence from the World Values Survey',doi:'https://doi.org/10.1037/pac0000444'},
-  {n:99,first:'Loustau',   year:2026,abbr:'Self Id',    theme:'peace',     title:'Social Network Diversity and Mental Well-Being During the COVID-19 Pandemic',doi:''},
+  {n:106,first:'Reinson',year:2026,abbr:'Nat Comms',theme:'peace',title:'Behavioural messages amplify tax incentives: A nationwide megastudy of retirement savings reminders',doi:'https://www.researchsquare.com/article/rs-8008072/latest'},
+  {n:98,first:'Loustau',year:2026,abbr:'Self Id',theme:'peace',title:'Outgroup representation in close networks shows a nonlinear association with mental well-being',doi:'https://doi.org/10.1080/15298868.2026.2728078'},
   {n:84,first:'Wu',        year:2026,abbr:'ASAP',       theme:'peace',     title:'Is academia for everyone? Experiences of U.S. psychology doctoral students',doi:'https://doi.org/10.1111/asap.70061'},
   {n:57,first:'Chukwudebe',year:2025,abbr:'PID',        theme:'peace',     title:'Independence of Intellect and Ego Relates to Increased Subjective Well-being',doi:'https://doi.org/10.1016/j.paid.2025.113091'},
   {n:17,first:'Hoogeveen',year:2022,abbr:'RBB',         theme:'peace',     title:'A many-analysts approach to the relation between religiosity and well-being',doi:'https://doi.org/10.1080/2153599X.2022.2070255'},
@@ -1334,7 +1361,7 @@ const sortedNodes = [...nodes].sort((a,b) => a.n - b.n);
 
 function buildTrajectory() {
   gTrajectory.selectAll('*').remove();
-  // End rings mark paper #1 (oldest) and #100 (newest)
+  // End rings mark paper #1 (oldest) and the newest
   gTrajectory.selectAll('circle.traj-end').data([sortedNodes[0], sortedNodes[sortedNodes.length-1]]).join('circle')
     .attr('class','traj-end').attr('r', 22).attr('fill','none')
     .attr('stroke','rgba(255,255,255,0.82)').attr('stroke-width', 2.5)
